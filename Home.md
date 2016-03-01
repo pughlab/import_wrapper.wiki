@@ -6,6 +6,6 @@ The import wrapper is a command-line tool that helps package a set of pipeline d
 
 Using the script is very simple, because almost all the interesting information is set in a configuration file. We'll come to that later. To run the script:
 
-    perl import_wrapper.pl --config <config.yml> --output <directory>
+    perl import.pl --config <config.yml> --output <directory>
 
 Note that the import wrapper doesn't overwrite anything that is already there, so if you have new input data, it's best to remove the output directory to ensure it actually gets processed.
