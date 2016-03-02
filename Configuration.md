@@ -51,7 +51,11 @@ The fields here are interpreted as follows:
 
 ### Settings
 
-There are a moderate number of other settings which can be adjusted, and which might need to be set depending on your environment. Many of these are used to make sure the Ensembl variant effect predictor can be run correctly, as its annotation is essential to proper import. These include:
+There are a moderate number of other settings which can be adjusted, and which might need to be set depending on your environment. Many of these are used to make sure the Ensembl variant effect predictor can be run correctly, as its annotation is essential to proper import. 
+
+Normally, we'd make these settings in a `defaults.yml` file which is used to fill in any default settings. So site-wide settings are best set here, rather than in the configuration for an individual study, where they'll just create an additional maintenance burden. 
+
+These settings include:
 
  * `vep_path` -- where is the Ensembl VEP installed 
  * `vep_data` -- where is the Ensembl VEP reading its data from
