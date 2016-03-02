@@ -48,3 +48,15 @@ The fields here are interpreted as follows:
  * `patient_generator` -- a string, using dollar strings, which builds a patient identifier from the values matched in the `sample_matcher`
  * `tumour_sample` -- a regular expression which tests whether a sample identifier is for a tumour sample or not
  * `normal_sample` -- a regular expression which tests whether a sample identifier is for a normal sample or not
+
+### Settings
+
+There are a moderate number of other settings which can be adjusted, and which might need to be set depending on your environment. Many of these are used to make sure the Ensembl variant effect predictor can be run correctly, as its annotation is essential to proper import. These include:
+
+ * `vep_path` -- where is the Ensembl VEP installed 
+ * `vep_data` -- where is the Ensembl VEP reading its data from
+ * `vep_dir_plugins ` -- what is the plugins directory for VEP
+ * `ref_fasta` -- where is the reference genome FASTA file for VEP
+ * `vep_forks` -- how much should we let VEP fork? (default is 4)
+ * `max_processes` -- how many files should we process in parallel? (default is 4)
+ * `no_vep_check_ref` -- if true, turns off reference cehcking in VEP (false by default)
